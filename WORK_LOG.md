@@ -1,5 +1,9 @@
 # Project Work Log
 
+## 2026-12-27 — Animated README previews
+
+- Added looping singles and doubles GIFs to the README and demo release. Both GIFs cover the complete annotated excerpts, and the release also provides the original-resolution MP4s.
+
 ## 2026-12-27 — README and research video demos
 
 - Documented the research pipeline, dataset sources, and singles and doubles results in the root README.

@@ -4,12 +4,12 @@ Computer vision research for analyzing recorded singles and doubles badminton fr
 
 ## Video demos
 
-Click either preview to download the annotated MP4. The clips show the refined court overlay, player masks and IDs, shuttle trails, shot labels, and score or review decisions.
+The previews loop automatically. Click either GIF to download the full-resolution MP4. The clips show the refined court overlay, player masks and IDs, shuttle trails, shot labels, and score or review decisions.
 
 | Singles · two rallies · 32 s | Doubles · one rally · 18 s |
 | --- | --- |
-| [![Singles badminton analysis showing two player masks, court lines, and shuttle tracking](docs/media/singles-analysis.jpg)](https://github.com/Aryan-coder-student/Badminton-Analytics-Yolov8/releases/download/research-demos-v1/singles-analysis.mp4) | [![Doubles badminton analysis showing four tracked players and two sides](docs/media/doubles-analysis.jpg)](https://github.com/Aryan-coder-student/Badminton-Analytics-Yolov8/releases/download/research-demos-v1/doubles-analysis.mp4) |
-| [Download singles demo](https://github.com/Aryan-coder-student/Badminton-Analytics-Yolov8/releases/download/research-demos-v1/singles-analysis.mp4) | [Download doubles demo](https://github.com/Aryan-coder-student/Badminton-Analytics-Yolov8/releases/download/research-demos-v1/doubles-analysis.mp4) |
+| [![Singles badminton analysis showing two player masks, court lines, and shuttle tracking](docs/media/singles-analysis.gif)](https://github.com/Aryan-coder-student/Badminton-Analytics-Yolov8/releases/download/research-demos-v1/singles-analysis.mp4) | [![Doubles badminton analysis showing four tracked players and two sides](docs/media/doubles-analysis.gif)](https://github.com/Aryan-coder-student/Badminton-Analytics-Yolov8/releases/download/research-demos-v1/doubles-analysis.mp4) |
+| [MP4](https://github.com/Aryan-coder-student/Badminton-Analytics-Yolov8/releases/download/research-demos-v1/singles-analysis.mp4) · [GIF](https://github.com/Aryan-coder-student/Badminton-Analytics-Yolov8/releases/download/research-demos-v1/singles-analysis.gif) | [MP4](https://github.com/Aryan-coder-student/Badminton-Analytics-Yolov8/releases/download/research-demos-v1/doubles-analysis.mp4) · [GIF](https://github.com/Aryan-coder-student/Badminton-Analytics-Yolov8/releases/download/research-demos-v1/doubles-analysis.gif) |
 
 The singles excerpt contains 29 detected contacts, one awarded point, and one rally sent for review. In the doubles excerpt, all 23 predicted contacts matched BFMD reference contacts within ±5 frames. The runner flagged an out candidate and sent the rally for review. [Video release and clip notes](https://github.com/Aryan-coder-student/Badminton-Analytics-Yolov8/releases/tag/research-demos-v1) · [Recorded-video evaluation](results/evaluation.md#recorded-video-checks)
 
