@@ -1,5 +1,10 @@
 # Project Work Log
 
+## 2026-12-27 — README and research video demos
+
+- Documented the research pipeline, dataset sources, and singles and doubles results in the root README.
+- Added clickable previews and published the two annotated clips as GitHub release assets. Checked local documentation links and decoded both clips end to end.
+
 ## 2026-10-17 — Repository hygiene and dependency lock sync
 
 - Excluded the local BFMD dataset, model directory, and macOS metadata from Git.
