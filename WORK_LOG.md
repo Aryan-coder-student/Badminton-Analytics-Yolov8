@@ -1,5 +1,9 @@
 # Project Work Log
 
+## 2026-12-27 — Architecture diagrams
+
+- Replaced the long architecture walkthrough with five Mermaid diagrams covering raw-video inference, player masks, shot recognition, classifier training, and point review. Kept the worked rally examples and links to the detailed methods.
+
 ## 2026-12-27 — Architecture and training walkthrough
 
 - Expanded the research architecture report with the court, segmentation, shuttle, contact recognition, training data, and point-calculation paths.
