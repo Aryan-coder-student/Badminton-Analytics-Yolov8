@@ -1,6 +1,21 @@
 # Badminton analyzer architecture
 
-[Video demos](../README.md#video-demos) · [Datasets](datasets.md) · [Training settings](training-pipeline.md) · [Evaluation](evaluation.md)
+[Video demos](../README.md#video-demos) · [Datasets](datasets.md) · [Training settings](training-pipeline.md) · [Scoring and fouls](scoring-and-fouls.md) · [Evaluation](evaluation.md)
+
+## Terms and meanings
+
+| Term | Meaning in this project |
+| --- | --- |
+| Court homography | A map from image coordinates to positions on the court floor, measured in metres. |
+| Segmentation mask | The pixels belonging to one player. The outline and team tint in the demo come from this mask. |
+| Pose keypoints | Estimated body joints, such as shoulders and wrists, used for tracking and shot recognition. |
+| Track ID and re-identification | A track ID links a player across consecutive frames. Re-identification helps associate the same player after an interruption or camera change. |
+| Near and far court ends | The two halves from the camera's viewpoint. The winning court end maps back to T1 or T2 using tracked identities. |
+| Contact and stroke family | A contact is a detected racket hit. Stroke family describes the action, such as smash, clear, or drop. |
+| Rally and terminal position | A rally is a sequence of contacts for one point. The terminal position is where the shuttle is estimated to have come down or stopped after the last shot. |
+| Model support | The score assigned to a predicted class. A threshold decides when the analyzer accepts that score. |
+| Review and unclassified ending | Review leaves the score unchanged. An unclassified ending can still award a point when the winning team is supported. |
+| Score ledger | The running record that counts accepted points, game wins, and match completion. |
 
 ## From video to match analysis
 

@@ -25,7 +25,7 @@ The singles excerpt contains 29 detected contacts, one awarded point, and one ra
 
 These are component scores on held-out singles annotations and a three-match S2 Doubles transfer set. The ending and action tests use annotated geometry. The reports also cover two alternative rally classifiers, class-level errors, and the accuracy and coverage of calls accepted by the review thresholds. Whole-match scoring, live latency, and specific service, foot, player-net-contact, and racket faults remain unevaluated.
 
-[Full evaluation and confusion matrices](results/evaluation.md) · [Model architecture and input features](results/model-architecture.md) · [Training pipeline and optimizers](results/training-pipeline.md)
+[Full evaluation and confusion matrices](results/evaluation.md) · [Model architecture and input features](results/model-architecture.md) · [Training pipeline and optimizers](results/training-pipeline.md) · [Scoring and fouls](results/scoring-and-fouls.md)
 
 ## Datasets
 

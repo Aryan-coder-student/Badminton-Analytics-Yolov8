@@ -6,6 +6,7 @@ This report documents a raw-footage pipeline for singles and doubles badminton. 
 | --- | --- |
 | [Datasets and splits](datasets.md) | Source datasets, match and annotation counts, image and video-frame counts, labels, and exclusions |
 | [Model architecture](model-architecture.md) | Locally trained and reused components, feature definitions, expected outputs, and checkpoint identities |
+| [Scoring and fouls](scoring-and-fouls.md) | How rally winners, point totals, game wins, and in/net/out decisions are calculated |
 | [Training pipeline](training-pipeline.md) | Preprocessing, objectives, optimizers, hyperparameters, model selection, and evaluation protocol |
 | [Evaluation](evaluation.md) | Validation and test metrics, confusion matrices, per-class results, ablations, and recorded-video checks |
 

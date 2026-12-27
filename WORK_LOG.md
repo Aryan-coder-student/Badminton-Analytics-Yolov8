@@ -1,5 +1,9 @@
 # Project Work Log
 
+## 2026-12-27 — Scoring guide and architecture terms
+
+- Added a terms table and a scoring guide that traces a detected rally through winner inference, point counting, and accepted foul counts. Linked the guide from the root README and research index.
+
 ## 2026-12-27 — Architecture diagrams
 
 - Replaced the long architecture walkthrough with five Mermaid diagrams covering raw-video inference, player masks, shot recognition, classifier training, and point review. Kept the worked rally examples and links to the detailed methods.
