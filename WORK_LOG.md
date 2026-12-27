@@ -1,5 +1,10 @@
 # Project Work Log
 
+## 2026-12-27 — Architecture and training walkthrough
+
+- Expanded the research architecture report with the court, segmentation, shuttle, contact recognition, training data, and point-calculation paths.
+- Cross-checked the locally trained and published model roles, split counts, thresholds, and the three worked rally examples against the code and saved run outputs.
+
 ## 2026-12-27 — Animated README previews
 
 - Added looping singles and doubles GIFs to the README and demo release. Both GIFs cover the complete annotated excerpts, and the release also provides the original-resolution MP4s.
